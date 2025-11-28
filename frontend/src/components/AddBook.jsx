@@ -14,8 +14,6 @@ const BookManager = () => {
   const addBookRef = useRef(null);      
   const imageInputRef = useRef(null); 
 
-          // "https://api.imgbb.com/1/upload?key=0c055e6c96686d86905feb759da9d401",
-
   async function uploadToImgBB(file) {
     const formData = new FormData();
     formData.append("image", file);
